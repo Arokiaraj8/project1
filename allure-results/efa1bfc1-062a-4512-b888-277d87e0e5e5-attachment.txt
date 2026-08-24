@@ -1,0 +1,4 @@
+[]
+simplealert: I am an alert box!
+confirm alert: Confirm pop up with OK and Cancel button
+promptalert: Do you like Automation ?

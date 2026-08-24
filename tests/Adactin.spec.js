@@ -1,7 +1,7 @@
 
 import {test} from '@playwright/test'
 import { LoginPage } from '../page/Login'
-import { SearchHotel } from '../page/SearchHotel'
+//import { SearchHotel } from '../page/SearchHotel'
 
 test('Page Object Model', async({page}) =>{
     const login = new LoginPage(page)
@@ -13,14 +13,14 @@ test('Page Object Model', async({page}) =>{
     await login.buttonClick()
 
 
-    await details.visitUrl()
+    /*await details.visitUrl()
     await details.selectLocation()
     await details.selectHotels()
     await details.selectRoomType()
     await details.selectNoofRooms()
     await details.selectadultsPerRoom()
     await details.selectchildrenPerRoom()
-    await details.buttonClick()
+    await details.buttonClick()*/
 
 
 

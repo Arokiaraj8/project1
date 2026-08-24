@@ -1,0 +1,16 @@
+
+        United States
+      
+[
+  '\n        Red\n      ',
+  '\n        Blue\n      ',
+  '\n        Yellow\n      '
+]
+[
+  '\n        Cat\n      ',
+  '\n        Deer\n      ',
+  '\n        Lion\n      '
+]
+simple alert: I am an alert box!
+confirmation alert: Press a button!
+Prompt: Please enter your name:
