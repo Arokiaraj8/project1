@@ -1,0 +1,3 @@
+Simple Alert: I am an alert box!
+confirmation alert: Press a Button !
+prompt alert: Please enter your name
